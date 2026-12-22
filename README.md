@@ -1,22 +1,27 @@
-### Hey, I'm Yiorgos
+### Hi, I'm Yiorgos 👋
 
-I'm a Computer Science graduate based in Thessaloniki, Greece. I specialize in building efficient backend systems, networking solutions, and real-time data applications.
+Computer Science graduate based in Thessaloniki, Greece. I build backend and data applications
+in Python, and I'm looking for my first role as a **junior backend / Python developer**.
 
----
+### Featured projects
 
-### 🛠️ Tech Stack & Skills
+- **[Corfu Smart City Dashboard](https://github.com/yioryis79/corfudashboard)** (BSc thesis): a Django app
+  that processes ~690k pedestrian-counter readings from Corfu Old Town into a database,
+  a JSON API and an interactive map and chart dashboard.
+  *Django · pandas · SQLite · Leaflet · Chart.js*
+- **[Wireless Sensor Network Simulation](https://github.com/yioryis79/SensorNetworkProject)**:
+  a reproducible study of sink placement in a 100-node network, with graph routing,
+  energy-cost metrics and 16 automated validation checks.
+  *Python · NetworkX · NumPy · pandas · Matplotlib*
 
-• Languages: Python, SQL
-• Backend & APIs: REST APIs, FastAPI
-• Data & Pipelines: Real-time Data Pipelines, Relational Databases (PostgreSQL)
-• Developer Tools: Git, Version Control
+### Skills
 
----
+- **Languages:** Python, SQL, JavaScript (basic), HTML/CSS
+- **Backend:** Django, REST/JSON APIs
+- **Data:** pandas, NumPy, data cleaning and pipelines, Matplotlib
+- **Fundamentals:** computer networks, graph algorithms, relational databases
+- **Tools:** Git, GitHub
 
+### Contact
 
----
----
-
-### 📬 Connect With Me
-* **LinkedIn:** https://www.linkedin.com/in/yiorgos-moumouris-a75111265/
-* **Email:** yioryis79@gmail.com
+[LinkedIn](https://www.linkedin.com/in/yiorgos-moumouris-a75111265/) · yioryis79@gmail.com
